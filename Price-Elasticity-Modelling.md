@@ -11,6 +11,11 @@ Product price elasticity depicts the relationship between volume of the product 
 
 Link - https://www.kaggle.com/datafiniti/electronic-products-prices
 
-The dataset is a timeseries data spanning two years for multiple products for one retail chain. Generally a time horizon of 2-3 years is ideal so that one does not overfit the data on older trade patterns. 
+The dataset is a timeseries data spanning two years for multiple products for one retail chain. Generally a time horizon of 2-3 years is ideal so that one does not overfit the data on older trade patterns. COVID has created new challenges in data handling as for most products pre-COVID trends do not necessarily hold true.
+
+#Usage of Price Elasticity Modelling
+Retail stores use Price Elasticity models across various dimensions like product pricing, High-Low pricing/promotions, waste optimization, markdown optimization etc. Companies may need to adjust product prices due to multiple push and pull factors like market competition, changes in product cost impacting profitability, product sales trends, changes in market share of key products, wastage etc. Each of these factors would impact product pricing differently. For eg pricing to counter competitor prices has lower dependence on profitability and higher dependence on customer preference towards the product. Budget constraints also play a big role in this. Consideration also is to be given to price wars which is more of a game theory problem. 
+
+
 
 
